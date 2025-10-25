@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import TodoItem from "./components/todoItem";
 
 const App = () => {
-  const [todos, setTodos] = useState(["hello", "hey"]);
+  const [todos, setTodos] = useState(['']);
   const [input, setInput] = useState([]);
 
   const handleInput = (e) => {
@@ -11,7 +11,7 @@ const App = () => {
 
   const handleClick = (e) => {
     e.preventDefault();
-    setTodos([...todos, input]);
+    setTodos([...todos, input.trim()]);
     setInput("");
   };
 
